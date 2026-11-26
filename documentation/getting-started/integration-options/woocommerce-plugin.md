@@ -62,13 +62,13 @@ These settings control the appearance and behavior of the hosted payment form. T
 The PayForm Builder tool can be used to help configure these settings. It is available at [https://easypay8.com/byopayform](https://easypay8.com/byopayform).
 {% endhint %}
 
-| Setting     | Description                                                                                                                                              | Default                                                 |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Widget Type | Determines which transaction type the widget collects. Available options: `payment` (Standard payment form), `combination` (Combo widget configuration). | payment                                                 |
-| Visible     | Controls which payment form fields are visible to the customer. Example configuration values are determined by the PayForm Builder tool.                 | 0600                                                    |
-| ReadOnly    | Determines whether specific payment fields are read-only.                                                                                                | 0000                                                    |
-| Styles      | Controls predefined style configuration options for the payment form.                                                                                    | 0001                                                    |
-| Colors      | Defines the color palette used by the payment form.                                                                                                      | #ffffff,#428bca,#007bff,#212121,#ffffff,#212121,#ffffff |
+| Setting     | Description                                                                                                                                                                                                       | Default                                                 |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Widget Type | Determines which transaction type the widget collects. Available options: `payment` (Standard payment form), `combination` (Combo widget configuration).                                                          | payment                                                 |
+| Visible     | Controls which payment form fields are visible to the customer. Example configuration values are determined by the PayForm Builder tool.                                                                          | 0600                                                    |
+| ReadOnly    | Determines whether specific payment fields are read-only.                                                                                                                                                         | 0000                                                    |
+| Styles      | <p>Controls predefined style configuration options for the payment form.<br><br><strong>Be sure to check the Hide Both Buttons option</strong> so that the form is submitted by woocommerce, not the Payform.</p> | 0201                                                    |
+| Colors      | Defines the color palette used by the payment form.                                                                                                                                                               | #ffffff,#428bca,#007bff,#212121,#ffffff,#212121,#ffffff |
 
 #### PayForm Configuration and Features
 

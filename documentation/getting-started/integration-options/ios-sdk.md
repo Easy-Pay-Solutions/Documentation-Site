@@ -30,14 +30,6 @@ Setup with Swift Package Manager
 .package(url: "https://github.com/Easy-Pay-Solutions/Mobile-SDK-IOS.git", from: "1.0.6")
 ```
 {% endstep %}
-
-{% step %}
-Setup with Cocoapods
-
-```ruby
-pod 'EasyPay'
-```
-{% endstep %}
 {% endstepper %}
 
 

@@ -109,6 +109,23 @@ func didSaveCard(consentId: Int?,
                  success: Bool)  {}
 ```
 
+To support Apple Pay set:
+
+```
+enableApplePay: true
+```
+
+in the CardSelectionViewController constructor and implement delegate method like this:
+
+```swift
+func didSelectApplePay() {
+    EasyPay.shared.apiClient.chargeApplePay(request: PKPaymentRequest,
+                               vc: UIViewController,
+                               delegate: EasyPayApplePayDelegate,
+                               completion: @escaping (Result<CreditCardSaleResponse, Error>) -> Void)
+}
+```
+
 #### Managing cards and payment
 
 For managing saved cards and paying, following initializer should be used:

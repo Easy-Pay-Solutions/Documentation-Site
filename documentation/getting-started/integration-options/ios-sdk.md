@@ -120,9 +120,9 @@ in the CardSelectionViewController constructor and implement delegate method lik
 ```swift
 func didSelectApplePay() {
     EasyPay.shared.apiClient.chargeApplePay(request: PKPaymentRequest,
-                               vc: UIViewController,
-                               delegate: EasyPayApplePayDelegate,
-                               completion: @escaping (Result<CreditCardSaleResponse, Error>) -> Void)
+    vc: UIViewController,
+    delegate: EasyPayApplePayDelegate,
+    completion: @escaping (Result<CreditCardSaleResponse, Error>) -> Void)
 }
 ```
 

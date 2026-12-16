@@ -48,6 +48,10 @@
 [ach-transactions.md](ach-transactions.md)
 {% endcontent-ref %}
 
+{% content-ref url="ach-consents.md" %}
+[ach-consents.md](ach-consents.md)
+{% endcontent-ref %}
+
 {% content-ref url="consent-annual-query.md" %}
 [consent-annual-query.md](consent-annual-query.md)
 {% endcontent-ref %}

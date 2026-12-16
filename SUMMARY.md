@@ -23,7 +23,7 @@
       * [Apple Pay / Google Pay](documentation/getting-started/integration-options/payform/apple-pay-google-pay.md)
       * [Incremental Authorizations](documentation/getting-started/integration-options/payform/incremental-authorizations.md)
       * [Subscription](documentation/getting-started/integration-options/payform/subscription.md)
-    * [PayForm (Blazor)](documentation/getting-started/integration-options/payform-1/README.md)
+    * [PayForm (v2)](documentation/getting-started/integration-options/payform-1/README.md)
       * [Apple Pay / Google Pay](documentation/getting-started/integration-options/payform-1/apple-pay-google-pay.md)
       * [Incremental Authorizations](documentation/getting-started/integration-options/payform-1/incremental-authorizations.md)
       * [Subscription](documentation/getting-started/integration-options/payform-1/subscription.md)

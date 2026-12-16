@@ -45,9 +45,7 @@ It might be difficult to prepare a PayForm request by yourself at first. **To ma
 
 This is the PayForm wizard tool:
 
-{% embed url="https://easypay8.com/payformwizard/" %}
-PayForm Builder
-{% endembed %}
+{% embed url="https://easypay8.com/payformwizard" %}
 
 This is a second option for creating PayForm configuration:
 

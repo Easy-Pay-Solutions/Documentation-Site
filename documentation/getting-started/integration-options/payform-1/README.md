@@ -65,7 +65,7 @@ This choice will also pre-determine some of the required fields and submission o
 
 There are several features to choose from.
 
-<table><thead><tr><th width="166">Feature</th><th>Description</th></tr></thead><tbody><tr><td>Subscription</td><td></td></tr><tr><td>Office Facing</td><td></td></tr><tr><td>Apple/Google Pay</td><td></td></tr><tr><td>Authorization Only</td><td></td></tr><tr><td>Recurring</td><td></td></tr><tr><td>WooCommerce</td><td></td></tr></tbody></table>
+<table><thead><tr><th width="166">Feature</th><th>Description</th></tr></thead><tbody><tr><td>Subscription</td><td>This allows the Payform to be used for subscription transactions.</td></tr><tr><td>Office Facing</td><td>This allows the Payform to be used for office-facing transactions. The merchant will be able to select whether to waive any fees.</td></tr><tr><td>Apple/Google Pay</td><td>This allows the Payform to be used with Apple and Google Pay.</td></tr><tr><td>Authorization Only</td><td>This tells the PayForm that any dollar amount authorized will stay in a PENDING state awaiting any changes or Incremental increases you specify using our API. Use this REST API call to execute incremental authorizations or finalize the transaction.</td></tr><tr><td>Recurring</td><td>This allows the Payform to be used for recurring transactions.</td></tr><tr><td>WooCommerce</td><td>This allows the Payform to be used with WooCommerce.</td></tr></tbody></table>
 
 ### Submission options
 
